@@ -2,7 +2,7 @@
 * Talk about schematic homework
 * Review analog electronics 
 * In-class exercise in analog electronics and reading schematics
-* Initial look at soldering
+* Initial look at soldering: [read and watch this](https://www.instructables.com/id/How-to-solder/)
 
 ### In-class exercise: analog electronics and reading schematics
 1. Form groups of 2 or 3 to work together
