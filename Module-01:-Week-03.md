@@ -32,3 +32,5 @@
 * Sparkfun
 
 ## Homework
+
+Integrate one of the three in-class exercises we did today into something larger. You can expand it with more LED's, or add a potentiometer, or even bring in an Arduino if you feel comfortable. If you have access to the equipment, build it with physical components, otherwise build it in Tinkercad or (preferably) Fritzing. Document your sketch and send me a link in the Canvas assignment
