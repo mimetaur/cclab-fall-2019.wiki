@@ -1,6 +1,6 @@
 ## Topics
 * Talk about schematic homework
-* Review analog electronics 
+* Review analog electronics [see slides](https://docs.google.com/presentation/d/1DOKEPFRoTAkWwkTNCLoMOg7ECJ4i6bevDDD8riT-ZRQ/edit?usp=sharing)
 * In-class exercise in analog electronics and reading schematics
 * Initial look at soldering: [read and watch this](https://www.instructables.com/id/How-to-solder/)
 
