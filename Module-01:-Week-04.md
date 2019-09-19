@@ -1,5 +1,5 @@
 ## Topics
-* Intro to the Arduino [see slides](https://docs.google.com/presentation/d/1EjZdz7ZAryU6Ra-KtkO375McdIzmhd3jwgmq2E12q40/edit?usp=sharing)
+* Intro to the Arduino ([see slides](https://docs.google.com/presentation/d/1EjZdz7ZAryU6Ra-KtkO375McdIzmhd3jwgmq2E12q40/edit?usp=sharing))
 * Break
 * In-class exercises using the Arduino
 * (If there's time) intro to initial code concepts in the Arduino environment
