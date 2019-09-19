@@ -7,7 +7,7 @@
 ### In-class exercise: analog electronics and reading schematics
 1. Form groups of 2 or 3 to work together (at least one of you has to have the recommended kit - I have one!)
 2. Go [here](https://github.com/mimetaur/cclab-fall-2019/tree/master/module01/week04) to find exercises.
-3. I included a PNG file of the schematic and a copy of the code for each exercise.
+3. I included an explanation (markdown) file, a PNG file of the schematic and a copy of the code for each exercise.
 
 ## Resources
 
