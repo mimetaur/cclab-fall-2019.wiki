@@ -4,7 +4,7 @@
 * **THERE IS NO CLASS NEXT WEEK (10/2)**: instead attend something at the [Festival of the New](https://www.newschool.edu/festival-of-new/)
 
 ## Reading
-Read section 1 of Form + Code and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+Read section 1 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5478902). 
 
 All of the readings are available [here](https://github.com/mimetaur/cclab-fall-2019/tree/master/module02/readings).
 
