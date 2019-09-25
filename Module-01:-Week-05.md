@@ -8,7 +8,7 @@ To follow along:
 1. Download the code and documentation [here](https://github.com/mimetaur/cclab-fall-2019/tree/master/module01/week05).
 2. Download the [p5.serialControl](https://github.com/p5-serial/p5.serialcontrol/releases) app. You will need to hook it up to your Arduino's serial port (much like you did in the Arduino app).
 3. Run the `.ino` code in the `Arduino/` folder in on your Arduino.
-4. Open one of the example HTML files in your browser.
+4. Open one of the example HTML files in your browser. **THE CODE HAS A REFERENCE TO THE SERIAL PORT IN IT THAT WILL HAVE TO CHANGE AS WELL**
 
 ## Reading
 Read section 1 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5478902). 
