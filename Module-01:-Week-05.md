@@ -1,7 +1,7 @@
 ## Topics
 * Week 5: Electronics meet Networked Ontologies and Computational Aesthetics
 * We'll look at a series of examples of a small performance tool using an Arduino and sensors (potentiometers) talking with P5.
-* **THERE IS NO CLASS NEXT WEEK (10/2)**:ATTEND SOMETHING AT [FESTIVAL OF THE NEW](https://www.newschool.edu/festival-of-new/)
+* **THERE IS NO CLASS NEXT WEEK (10/2)**: instead attend something at the [Festival of the New](https://www.newschool.edu/festival-of-new/)
 
 ## Reading
 Read section 1 of Form + Code and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
