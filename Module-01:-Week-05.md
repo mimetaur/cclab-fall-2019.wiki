@@ -1,5 +1,5 @@
 ## Topics
-* Week 5: Electronics meet Networked Ontologies and Computational Aesthetics
+* Week 5: Electronics (Module 1) meet Networked Ontologies and Computational Aesthetics (Module 2)
 * We'll look at a series of examples of a small performance tool using an Arduino and sensors (potentiometers) talking with P5.
 * **THERE IS NO CLASS NEXT WEEK (10/2)**: instead attend something at the [Festival of the New](https://www.newschool.edu/festival-of-new/)
 
