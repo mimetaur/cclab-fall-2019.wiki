@@ -16,9 +16,15 @@ To follow along:
 4. Open one of the example HTML files in your browser. **THE CODE HAS A REFERENCE TO THE SERIAL PORT IN IT THAT WILL HAVE TO CHANGE AS WELL**
 
 ### Architecture
-* ![Schematic](https://github.com/mimetaur/cclab-fall-2019/blob/master/module01/week05/doc/networked_performance_schematic.png)
-* ![Hardware](https://github.com/mimetaur/cclab-fall-2019/blob/master/module01/week05/doc/architecture_hardware.png)
-* ![Software](https://github.com/mimetaur/cclab-fall-2019/blob/master/module01/week05/doc/software_architecture.png)
+
+#### Schematic
+![Schematic](https://github.com/mimetaur/cclab-fall-2019/blob/master/module01/week05/doc/networked_performance_schematic.png)
+
+#### Hardware
+![Hardware](https://github.com/mimetaur/cclab-fall-2019/blob/master/module01/week05/doc/architecture_hardware.png)
+
+#### Software
+![Software](https://github.com/mimetaur/cclab-fall-2019/blob/master/module01/week05/doc/software_architecture.png)
 
 ## Reading
 Read section 1 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5478902). 
