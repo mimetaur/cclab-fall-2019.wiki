@@ -1,5 +1,5 @@
 ## Topics
-![Networks and Nodes](https://www.lifewire.com/thmb/L8jAtfX-l4L7LyUgEhkWXO6VwzU=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/network-5a25637c482c5200370a3d00.jpg)
+![Networks and Nodes](https://github.com/mimetaur/cclab-fall-2019/blob/master/module01/week05/img/nodes.png)
 * Week 5: Electronics (Module 1) meet Networked Ontologies and Computational Aesthetics (Module 2)
 * We'll look at a series of examples of a small performance tool (a "video synthesizer") using an Arduino and sensors (potentiometers) talking with P5. 
 * We'll do a close reading of the code, and I'll explain how some of the pieces fit together.
