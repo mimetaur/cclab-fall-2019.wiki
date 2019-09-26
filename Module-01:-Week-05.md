@@ -1,6 +1,8 @@
 ## Topics
 * Week 5: Electronics (Module 1) meet Networked Ontologies and Computational Aesthetics (Module 2)
-* We'll look at a series of examples of a small performance tool using an Arduino and sensors (potentiometers) talking with P5.
+* We'll look at a series of examples of a small performance tool (a "video synthesizer") using an Arduino and sensors (potentiometers) talking with P5. 
+* We'll do a close reading of the code, and I'll explain how some of the pieces fit together.
+* If there's time, we'll begin to look into the basics of computational aesthetics with p5. Because you'll be reading from Form + Code, you'll have a (non-technical) introduction to the topic outside of class.
 * **THERE IS NO CLASS NEXT WEEK (10/2)**: instead attend something at the [Festival of the New](https://www.newschool.edu/festival-of-new/)
 
 ## Linking p5.js and Arduino: a series of examples
