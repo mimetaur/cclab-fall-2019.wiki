@@ -37,12 +37,8 @@ All of the readings are available [here](https://github.com/mimetaur/cclab-fall-
 
 2. [Make a GitHub account](https://github.com/join).
 
-3. Create four new sketches using the p5.js editor.
-
-Each one should get pasted into a [GitHub Gist](https://gist.github.com) and the Canvas assignment should contain the links.
-
-Here are some ideas for your four sketches:
-1. Recreate one of Sol Lewitt's [Wall Drawings](https://massmoca.org/sol-lewitt/) in p5.js
-2. Use [oblique strategies](http://stoney.sb.org/eno/oblique.html) to transform your in-class exercise in a new direction.
-3. Try re-creating one of the pieces from [Programmed](https://www.whitney.org/exhibitions/programmed) at the Whitney.
-4. Experiment with an idea from your Form + Code Chapter 2 reading.
+3. Create four new sketches using the p5.js editor. Each one should get pasted into a [GitHub Gist](https://gist.github.com) and the Canvas assignment should contain the links. Here are some ideas for your four sketches:
+    1. Recreate one of Sol Lewitt's [Wall Drawings](https://massmoca.org/sol-lewitt/) in p5.js
+    2. Use [oblique strategies](http://stoney.sb.org/eno/oblique.html) to transform your in-class exercise in a new direction.
+    3. Try re-creating one of the pieces from [Programmed](https://www.whitney.org/exhibitions/programmed) at the Whitney.
+    4. Experiment with an idea from your Form + Code Chapter 2 reading.
