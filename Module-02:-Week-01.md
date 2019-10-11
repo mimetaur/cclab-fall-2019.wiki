@@ -17,8 +17,7 @@
 4. Make variables (using `let`) for the **color** of the ellipse and the **radius** of the ellipse.
 5. Now make the ellipse color be randomly chosen at startup (inside `setup()`) using `random()`
 6. The ellipse needs to only draw to the screen if `mouseIsPressed`
-7. Finally, make the ellipse change to a new random color when ANY KEY is pressed using another built in variable, `keyIsPressed`
-
+7. Finally, make the ellipse change to a new random color when ANY KEY is pressed using the event listener function `keyPressed()`
 
 ## Resources
 * [p5.js](https://p5js.org)
