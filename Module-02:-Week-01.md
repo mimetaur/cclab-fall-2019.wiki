@@ -16,7 +16,8 @@
 3. Remove the outer stroke with `noStroke()`
 4. Make variables (using `let`) for the **color** of the ellipse and the **radius** of the ellipse.
 5. Now make the ellipse color be randomly chosen at startup (inside `setup()`) using `random()`
-6. Finally, make the ellipse change to a new random color when the mouse is pressed using another built in variable, `mouseIsPressed`
+6. The ellipse needs to only draw to the screen if `mouseIsPressed`
+6. Finally, make the ellipse change to a new random color when ANY KEY is pressed using another built in variable, `keyIsPressed`
 
 
 ## Resources
