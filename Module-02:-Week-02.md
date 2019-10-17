@@ -4,8 +4,8 @@
 
 ## Topics
 * Data art vs data visualization
-* Example API: weather
-* Exploring API's 1: endpoint reference docs
+* Example API: [OpenWeatherAPI](https://openweathermap.org/api)
+* Exploring API's 1: [endpoint reference docs](https://openweathermap.org/current)
 * Getting data with APIs using `loadJSON()` and `preload()`
 * Exploring API's 2: using `print()` and the JavaScript console in Chrome.
 * `map()` aka massaging raw data to achieve aesthetic goals
