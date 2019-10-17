@@ -74,7 +74,8 @@ All of the readings are available [here](https://github.com/mimetaur/cclab-fall-
 
 ## Homework
 **All homework is due Thursday, October 24th.**
+1. [Sign up](https://home.openweathermap.org/users/sign_up) for the OpenWeatherMap API key. Right now all the assignments are using my API key, and it will quickly get rate-limited. 
 
-1. Read Form + Code chapter 3. Write a ~100 word response in our [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5509135).
+2. Read Form + Code chapter 3. Write a ~100 word response in our [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5509135).
 
-2. Make two sketches that use the OpenWeather API. One can be a flat image using `noLoop()` but one should be an animation. They should use data sources other than the ones in the example files. Create each one as a GitHub Gist, and send me the links.
+3. Make two sketches that use the OpenWeather API. One can be a flat image using `noLoop()` but one should be an animation. They should use data sources other than the ones in the example files. Create each one as a GitHub Gist, and send me the links.
