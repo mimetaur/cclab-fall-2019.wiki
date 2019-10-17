@@ -22,7 +22,7 @@ Check out the code [here](https://github.com/mimetaur/cclab-fall-2019/blob/maste
 **For your in-class exercise, make your own drawing using this data.** Take a look at the API and the API results, and try using it to draw something on the screen. I used the wind data. It's very simple, static data so don't worry about making ambitious results at this point. Use map to get results more appropriate for pixels and colors.
 
 ### Example 2
-Check out the code [here](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week02/examples/example02/sketch.js) and run it locally. 
+Check out the code [here](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week02/examples/example02/sketch.js) and run it locally.
 
 **For your in-class exercise**, make your own animation using pieces of API animation. You don't need to use my technique, in fact I encourage you not to!
 
@@ -30,6 +30,42 @@ Check out the code [here](https://github.com/mimetaur/cclab-fall-2019/blob/maste
 * [JSONView Chrome Extension](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en)
 * [p5 reference: loadJSON](https://p5js.org/reference/#/p5/loadJSON)
 * [p5 reference: map](https://p5js.org/reference/#/p5/map)
+
+## p5.js Review: The Coding Train
+If you aren't feeling comfortable with the basics of p5.js, check out these Coding Train videos by Dan Shiffman:
+
+### Intro
+* [Video 1](https://youtu.be/yPWkPOfnGsw)
+* [Video 2](https://youtu.be/MXs1cOlidWs)
+* [Video 3](https://youtu.be/c3TeLi6Ns1E)
+* [Video 4](https://youtu.be/riiJTF5-N7c)
+* [Video 5](https://youtu.be/LuGsp5KeJMM)
+* [Video 6](https://youtu.be/xJcrPJuem5Q)
+* [Video 7](https://youtu.be/RnS0YNuLfQQ)
+
+### Variables and Math
+* [Variables](https://youtu.be/Bn_B3T_Vbxs)
+* [map()](https://youtu.be/nicMAoW6u1g)
+* [random()](https://youtu.be/nfmV2kuQKwA)
+
+### Functions
+* [Functions: Basics](https://thecodingtrain.com/Tutorials/5-functions/5.1-basics.html)
+* [Functions: Parameters and Arguments](https://thecodingtrain.com/Tutorials/5-functions/5.2-parameters-arguments.html)
+* [Functions: Functions and Return](https://thecodingtrain.com/Tutorials/5-functions/5.3-return.html)
+
+### Conditionals
+* Introduction to Conditional Statements - [https://youtu.be/1Osb_iGDdjk](https://youtu.be/1Osb_iGDdjk)
+* The Bouncing Ball - [https://youtu.be/LO3Awjn_gyU](https://youtu.be/LO3Awjn_gyU)
+* Else and Else if, AND and OR - [https://youtu.be/r2S7j54I68c](https://youtu.be/r2S7j54I68c)
+
+### Transformations and Coordinate Systems
+* Transformations Pt.1 (Translate, Rotate, Push/Pop) - [https://youtu.be/o9sgjuh-CBM](https://youtu.be/o9sgjuh-CBM)
+* Transformations Pt.2 (Scale) - [https://youtu.be/pkHZTWOoTLM](https://youtu.be/pkHZTWOoTLM)
+* Transformations Pt.3 - [https://youtu.be/IVMvq9rd8dA](https://youtu.be/IVMvq9rd8dA)
+
+### Loops
+* [While and for loops](https://youtu.be/cnRD9o6odjk)
+* [Nested loops](https://youtu.be/1c1_TMdf8b8)
 
 ## Reading
 Read chapter 3 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5509135).
