@@ -13,6 +13,9 @@
 ## In-class exercise: using the openweather API to make a sketch
 
 ### Example 1
+![Example 1 result](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week02/examples/example01/example01.png)
+Check out the code [here](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week02/examples/example01/sketch.js)
+
 Take a look at the API and the API results, and try using it to draw something on the screen. I used the wind data. It's very simple, static data so don't worry about making ambitious results at this point. Use map to get results more appropriate for pixels and colors.
 
 
