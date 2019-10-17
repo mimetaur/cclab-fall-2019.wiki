@@ -6,7 +6,7 @@
 * Data art vs data visualization
 * Example API: weather
 * Exploring API's 1: endpoint reference docs
-* Getting data with APIs using `loadJson()` and `preload()`
+* Getting data with APIs using `loadJSON()` and `preload()`
 * Exploring API's 2: using `print()` and the JavaScript console in Chrome.
 * `map()` aka massaging raw data to achieve aesthetic goals
 
