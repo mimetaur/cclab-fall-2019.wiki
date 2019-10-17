@@ -10,11 +10,14 @@
 * Exploring API's 2: using `print()` and the JavaScript console in Chrome.
 * `map()` aka massaging raw data to achieve aesthetic goals
 
-## In-class exercise: using the weather API to make a sketch
+## In-class exercise: using the openweather API to make a sketch
+
+### Example 1
+Take a look at the API and the API results, and try using it to draw something on the screen. I used the wind data. It's very simple, static data so don't worry about making ambitious results at this point. Use map to get results more appropriate for pixels and colors.
 
 
 ## Resources
-
+* [JSONView Chrome Extension](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en)
 
 ## Reading
 Read chapter 3 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](#).
