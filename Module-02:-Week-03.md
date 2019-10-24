@@ -36,10 +36,11 @@ Is this an example of computational aesthetics? **Why or why not?**
 
 To reiterate, computational aesthetics mean we're working with the material of computation: work should be **generative**, **interactive**, **data driven**, **complex**, or **intelligent**.
 
-Tools commonly used in computational work (aka "creative coding") include **repetition**, **randomness**, **noise**, **proceduralism**.
+Tools commonly used in computational work (aka "creative coding") include **repetition**, **randomness**, **noise**, and **proceduralism**.
 
 We often use concepts derived from computer science like **abstraction**, **encapsulation**, and  **parameterization**.
 
+We'll look at some of these today as we work together on live-coding some sketches.
 
 ## Resources
 
