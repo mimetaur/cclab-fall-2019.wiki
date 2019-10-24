@@ -2,9 +2,8 @@
 * If you don't have assignment 6 in, or you're concerned about getting assignment 7 in tonight, talk to me.
 * You can **email me** for help or use **DT Study** and I strongly encourage you to review the [Coding Train](https://github.com/mimetaur/cclab-fall-2019/wiki/Module-02:-Week-02#p5js-review-the-coding-train) videos I linked to last week.
 
-## Topics
 
-### Computational aesthetics
+## Computational aesthetics: a review
 ```javascript
 function setup() {
   createCanvas(600, 600);
@@ -42,7 +41,7 @@ We often use concepts derived from computer science like **abstraction**, **enca
 
 We'll look at some of these today as we work together on live-coding some sketches.
 
-### Live coding
+## Live-coding (full-class collaboration)
 
 We're using Sol LeWitt's Wall Drawing's (again) as [shown at Mass MoCA](https://massmoca.org/sol-lewitt/).
 
@@ -70,7 +69,7 @@ The room (or wall) is divided vertically into fifteen parts. All one-, two-, thr
 
 ![#422 image](https://massmoca.org/wp-content/uploads/2015/12/413-1.jpg)
 
-### In-class assignment
+## In-class individual assignment (if there's time)
 Approach this the same way I did translating the above wall drawings into code.
 
 **NOTE** If you want to *actually* do this with 20,000 lines, you'll probably want to work locally like we did last week with Visual Studio Code or a similar text editor. You may find that the p5.js online editor is not up to the job.
