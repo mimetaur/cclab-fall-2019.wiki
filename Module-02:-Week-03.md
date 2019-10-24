@@ -44,7 +44,7 @@ We'll look at some of these today as we work together on live-coding some sketch
 
 ### Live coding
 
-1.[Sol LeWitt — Wall Drawing #160](https://massmoca.org/event/walldrawing160/)
+1. [Sol LeWitt — Wall Drawing #160](https://massmoca.org/event/walldrawing160/)
 
 ![Sol LeWitt Wall Drawing #160](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-160-1280x1280.jpg)
 
