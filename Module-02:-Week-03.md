@@ -42,9 +42,14 @@ We often use concepts derived from computer science like **abstraction**, **enca
 
 We'll look at some of these today as we work together on live-coding some sketches.
 
-### Live-coding sketch #1
+### Live code: Sol LeWitt Wall Drawing #160
 
 ![Sol LeWitt Wall Drawing #160](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-160-1280x1280.jpg)
+[Sol LeWitt — Wall Drawing #160](https://massmoca.org/event/walldrawing160/)
+
+A black outlined square with a red diagonal line centered on the axis between the upper left and lower right corners and another red diagonal line centered on the axis between the lower left and upper right corners.
+
+
 
 ## Resources
 
