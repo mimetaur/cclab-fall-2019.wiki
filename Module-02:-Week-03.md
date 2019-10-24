@@ -1,7 +1,12 @@
 ## Logistics
 * If you don't have assignment 6 in, or you're concerned about getting assignment 7 in tonight, talk to me.
 * You can **email me** for help or use **DT Study** and I strongly encourage you to review the [Coding Train](https://github.com/mimetaur/cclab-fall-2019/wiki/Module-02:-Week-02#p5js-review-the-coding-train) videos I linked to last week.
+* If you're stuck on the API assignment, watch the videos below:
 
+## Video tutorials on JSON and APIs
+* [What is JSON? Part I](https://www.youtube.com/watch?v=_NFkzw6oFtQ)
+* [What is JSON? Part II](https://www.youtube.com/watch?v=118sDpLOClw)
+* [Loading JSON from a URL](https://www.youtube.com/watch?v=6mT3r8Qn1VY)
 
 ## Computational aesthetics: a review
 ```javascript
