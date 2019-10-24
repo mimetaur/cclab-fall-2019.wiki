@@ -1,5 +1,5 @@
 ## Logistics
-* If you don't have assignment 6 in, or you're concerned about getting assignment 7 in tonight, talk to me.
+* If you don't have assignment 6 in, or you're concerned about getting assignment 7 in tonight, talk to me/email me.
 * You can **email me** for help or use **DT Study** and I strongly encourage you to review the [Coding Train](https://github.com/mimetaur/cclab-fall-2019/wiki/Module-02:-Week-02#p5js-review-the-coding-train) videos I linked to last week.
 * If you're stuck on the API assignment, watch the videos below:
 
