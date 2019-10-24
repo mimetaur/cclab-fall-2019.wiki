@@ -1,1 +1,53 @@
-tbd
+## Logistics
+* If you don't have assignment 6 in, or you're concerned about getting assignment 7 in tonight, talk to me.
+* You can **email me** for help or use **DT Study** and I strongly encourage you to review the [Coding Train](https://github.com/mimetaur/cclab-fall-2019/wiki/Module-02:-Week-02#p5js-review-the-coding-train) videos I linked to last week.
+
+## Topics
+
+### Computational aesthetics
+```javascript
+function setup() {
+  createCanvas(600, 600);
+  noLoop();
+}
+
+function draw() {
+
+  // draw the sky
+  noStroke();
+  fill(0, 0, 255);
+  rect(0, 0, 800, 600);
+
+  // draw the grass
+  fill(0, 255, 0);
+  rect(0, 400, 800, 200);
+
+  // draw the main part of the house
+  fill(255, 255, 0);
+  rect(200, 250, 200, 200);
+
+  // draw the roof
+  fill(255, 0, 0);
+  triangle(150, 250, 300, 100, 450, 250);
+
+}
+```
+Is this an example of computational aesthetics? **Why or why not?**
+
+To reiterate, computational aesthetics mean we're working with the material of computation: work should be **generative**, **interactive**, **data driven**, **complex**, or **intelligent**.
+
+Tools commonly used in computational work (aka "creative coding") include **repetition**, **randomness**, **noise**, **proceduralism**. We often use concepts derived from computer science like **abstraction**, **encapsulation**, and  **parameterization**.
+
+
+## Resources
+
+
+## Reading
+Read chapter 4 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](#).
+
+All of the readings are available [here](https://github.com/mimetaur/cclab-fall-2019/tree/master/module02/readings).
+
+## Homework
+**All homework is due Thursday, October 31st.**
+
+1. Read Form + Code chapter 3. Write a ~100 word response in our [Canvas discussion thread](#).
