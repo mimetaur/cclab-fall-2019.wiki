@@ -65,15 +65,18 @@ A black outlined square with a red diagonal line centered on the axis between th
 Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
 
 4. [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
+
 The room (or wall) is divided vertically into fifteen parts. All one-, two-, three-, and four-part combinations of four colors, using color ink washes.
 
 ![#422 image](https://massmoca.org/wp-content/uploads/2015/12/413-1.jpg)
 
 5. [Sol LeWitt — Wall Drawing #1180](https://massmoca.org/event/wall-drawing-1180/)
 
+Within a four-meter (160”) circle, draw 10,000 black straight lines and 10,000 black not straight lines. All lines are randomly spaced and equally distributed.
+
 ![#1180 image](https://massmoca.org/wp-content/uploads/2016/01/sol_lewitt_1180-1.jpg)
 
-Within a four-meter (160”) circle, draw 10,000 black straight lines and 10,000 black not straight lines. All lines are randomly spaced and equally distributed.
+
 
 
 
