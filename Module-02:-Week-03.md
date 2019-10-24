@@ -67,7 +67,7 @@ Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
 
 The room (or wall) is divided vertically into fifteen parts. All one-, two-, three-, and four-part combinations of four colors, using color ink washes.
 
-![#422 image](https://massmoca.org/wp-content/uploads/2015/12/413-1.jpg)
+![#422 image](https://massmoca.org/wp-content/uploads/2015/12/422-1.jpg)
 
 ## In-class individual assignment (if there's time)
 Approach this the same way I did translating the above wall drawings into code.
