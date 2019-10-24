@@ -45,25 +45,25 @@ We'll look at some of these today as we work together on live-coding some sketch
 
 We're using Sol LeWitt's Wall Drawing's (again) as [shown at Mass MoCA](https://massmoca.org/sol-lewitt/).
 
-1. [Sol LeWitt — Wall Drawing #154](https://massmoca.org/event/walldrawing154/)
+#### [Sol LeWitt — Wall Drawing #154](https://massmoca.org/event/walldrawing154/)
 
 A black outlined square with a red horizontal line from the midpoint of the left side toward the middle of the right side.
 
 ![#154 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-154-1280x1280.jpg)
 
-2. [Sol LeWitt — Wall Drawing #160](https://massmoca.org/event/walldrawing160/)
+#### [Sol LeWitt — Wall Drawing #160](https://massmoca.org/event/walldrawing160/)
 
 A black outlined square with a red diagonal line centered on the axis between the upper left and lower right corners and another red diagonal line centered on the axis between the lower left and upper right corners.
 
 ![#160 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-160-1280x1280.jpg)
 
-3. [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
+#### [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
 
 The room (or wall) is divided vertically into fifteen parts. All one-, two-, three-, and four-part combinations of four colors, using color ink washes.
 
 ![#422 image](https://massmoca.org/wp-content/uploads/2015/12/422-1.jpg)
 
-4. [Sol LeWitt — Wall Drawing #86](https://massmoca.org/event/walldrawing86/)
+#### [Sol LeWitt — Wall Drawing #86](https://massmoca.org/event/walldrawing86/)
 
 Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
 
@@ -74,7 +74,7 @@ Approach this the same way I did translating the above wall drawings into code.
 
 **NOTE** If you want to *actually* do this with 20,000 lines, you'll probably want to work locally like we did last week with Visual Studio Code or a similar text editor. You may find that the p5.js online editor is not up to the job.
 
-1. [Sol LeWitt — Wall Drawing #1180](https://massmoca.org/event/wall-drawing-1180/)
+#### [Sol LeWitt — Wall Drawing #1180](https://massmoca.org/event/wall-drawing-1180/)
 
 Within a four-meter (160”) circle, draw 10,000 black straight lines and 10,000 black not straight lines. All lines are randomly spaced and equally distributed.
 
