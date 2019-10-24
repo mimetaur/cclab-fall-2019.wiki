@@ -73,6 +73,8 @@ The room (or wall) is divided vertically into fifteen parts. All one-, two-, thr
 ### In-class assignment
 Approach this the same way I did translating the above wall drawings into code.
 
+**NOTE** If you want to *actually* do this with 20,000 lines, you'll probably want to work locally like we did last week with Visual Studio Code or a similar text editor. You may find that the p5.js online editor is not up to the job.
+
 1. [Sol LeWitt — Wall Drawing #1180](https://massmoca.org/event/wall-drawing-1180/)
 
 Within a four-meter (160”) circle, draw 10,000 black straight lines and 10,000 black not straight lines. All lines are randomly spaced and equally distributed.
