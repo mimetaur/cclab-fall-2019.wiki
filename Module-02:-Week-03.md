@@ -57,17 +57,17 @@ A black outlined square with a red diagonal line centered on the axis between th
 
 ![#160 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-160-1280x1280.jpg)
 
-3. [Sol LeWitt — Wall Drawing #86](https://massmoca.org/event/walldrawing86/)
-
-Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
-
-![#86 image](https://massmoca.org/wp-content/uploads/2015/12/sol_lewitt_86.jpg)
-
-4. [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
+3. [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
 
 The room (or wall) is divided vertically into fifteen parts. All one-, two-, three-, and four-part combinations of four colors, using color ink washes.
 
 ![#422 image](https://massmoca.org/wp-content/uploads/2015/12/422-1.jpg)
+
+4. [Sol LeWitt — Wall Drawing #86](https://massmoca.org/event/walldrawing86/)
+
+Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
+
+![#86 image](https://massmoca.org/wp-content/uploads/2015/12/sol_lewitt_86.jpg)
 
 ## In-class individual assignment (if there's time)
 Approach this the same way I did translating the above wall drawings into code.
