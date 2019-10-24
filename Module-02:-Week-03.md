@@ -49,25 +49,25 @@ We're using Sol LeWitt's Wall Drawing's (again) as [shown at Mass MoCA](https://
 
 A black outlined square with a red horizontal line from the midpoint of the left side toward the middle of the right side.
 
-![#154 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-154-1280x1280.jpg)
+![#154 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_154.jpg)
 
 #### [Sol LeWitt — Wall Drawing #160](https://massmoca.org/event/walldrawing160/)
 
 A black outlined square with a red diagonal line centered on the axis between the upper left and lower right corners and another red diagonal line centered on the axis between the lower left and upper right corners.
 
-![#160 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-160-1280x1280.jpg)
+![#160 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_160.jpg)
 
 #### [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
 
 The room (or wall) is divided vertically into fifteen parts. All one-, two-, three-, and four-part combinations of four colors, using color ink washes.
 
-![#422 image](https://massmoca.org/wp-content/uploads/2015/12/422-1.jpg)
+![#422 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_422.jpg)
 
 #### [Sol LeWitt — Wall Drawing #86](https://massmoca.org/event/walldrawing86/)
 
 Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
 
-![#86 image](https://massmoca.org/wp-content/uploads/2015/12/sol_lewitt_86.jpg)
+![#86 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_86.jpg)
 
 ## In-class individual assignment (if there's time)
 Approach this the same way I did translating the above wall drawings into code.
@@ -78,7 +78,7 @@ Approach this the same way I did translating the above wall drawings into code.
 
 Within a four-meter (160”) circle, draw 10,000 black straight lines and 10,000 black not straight lines. All lines are randomly spaced and equally distributed.
 
-![#1180 image](https://massmoca.org/wp-content/uploads/2016/01/sol_lewitt_1180-1.jpg)
+![#1180 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_1180.jpg)
 
 ## Reading
 Read chapter 4 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5518438).
