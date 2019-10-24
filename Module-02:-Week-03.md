@@ -36,7 +36,7 @@ Is this an example of computational aesthetics? **Why or why not?**
 
 To reiterate, computational aesthetics mean we're working with the material of computation: work should be **generative**, **interactive**, **data driven**, **complex**, or **intelligent**.
 
-Tools commonly used in computational work (aka "creative coding") include **repetition**, **randomness**, **noise**, and **proceduralism**.
+Tools commonly used in computational work (aka "creative coding") include **repetition**, **transformation**, **chance (randomness or noise)**, and **proceduralism**.
 
 We often use concepts derived from computer science like **abstraction**, **encapsulation**, and  **parameterization**.
 
@@ -48,21 +48,21 @@ We're using Sol LeWitt's Wall Drawing's (again) as [shown at Mass MoCA](https://
 
 1. [Sol LeWitt — Wall Drawing #154](https://massmoca.org/event/walldrawing154/)
 
-![#154 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-154-1280x1280.jpg)
-
 A black outlined square with a red horizontal line from the midpoint of the left side toward the middle of the right side.
+
+![#154 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-154-1280x1280.jpg)
 
 2. [Sol LeWitt — Wall Drawing #160](https://massmoca.org/event/walldrawing160/)
 
-![#160 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-160-1280x1280.jpg)
-
 A black outlined square with a red diagonal line centered on the axis between the upper left and lower right corners and another red diagonal line centered on the axis between the lower left and upper right corners.
+
+![#160 image](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-160-1280x1280.jpg)
 
 3. [Sol LeWitt — Wall Drawing #86](https://massmoca.org/event/walldrawing86/)
 
-![#86 image](https://massmoca.org/wp-content/uploads/2015/12/sol_lewitt_86.jpg)
-
 Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
+
+![#86 image](https://massmoca.org/wp-content/uploads/2015/12/sol_lewitt_86.jpg)
 
 4. [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
 
@@ -70,26 +70,27 @@ The room (or wall) is divided vertically into fifteen parts. All one-, two-, thr
 
 ![#422 image](https://massmoca.org/wp-content/uploads/2015/12/413-1.jpg)
 
-5. [Sol LeWitt — Wall Drawing #1180](https://massmoca.org/event/wall-drawing-1180/)
+### In-class assignment
+Approach this the same way I did translating the above wall drawings into code.
+
+1. [Sol LeWitt — Wall Drawing #1180](https://massmoca.org/event/wall-drawing-1180/)
 
 Within a four-meter (160”) circle, draw 10,000 black straight lines and 10,000 black not straight lines. All lines are randomly spaced and equally distributed.
 
 ![#1180 image](https://massmoca.org/wp-content/uploads/2016/01/sol_lewitt_1180-1.jpg)
 
-
-
-
-
-
-## Resources
-
-
 ## Reading
-Read chapter 4 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](#).
+Read chapter 4 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5518438).
 
 All of the readings are available [here](https://github.com/mimetaur/cclab-fall-2019/tree/master/module02/readings).
 
 ## Homework
 **All homework is due Thursday, October 31st.**
 
-1. Read Form + Code chapter 3. Write a ~100 word response in our [Canvas discussion thread](#).
+1. Read Form + Code chapter 3. Write a ~100 word response in our [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5518438).
+
+2. Choose three of Sol LeWitt's wall drawings. How you approach the code to this assignment depends on how comfortable you are with p5.js.
+
+If you've been struggling with p5, start with the naive approach, and just use the p5 drawing functions to get the job done, like `line()`, `rect()`, and `ellipse()`.
+
+If you're feeling more comfortable, use some combination of **repitition**, **transformation**, **randomness**, or **parameterization** in each of your sketches. Use functions, arrays, objects, and for loops as needed to achieve your goals.
