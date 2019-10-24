@@ -89,8 +89,8 @@ All of the readings are available [here](https://github.com/mimetaur/cclab-fall-
 
 1. Read Form + Code chapter 3. Write a ~100 word response in our [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5518438).
 
-2. Choose three of Sol LeWitt's wall drawings. How you approach the code to this assignment depends on how comfortable you are with p5.js.
+2. Choose three of [Sol LeWitt's wall drawings](https://massmoca.org/sol-lewitt/), and adapt them as computational sketches. How you approach the code to this assignment depends on how comfortable you are with p5.js.
 
 If you've been struggling with p5, start with the naive approach, and just use the p5 drawing functions to get the job done, like `line()`, `rect()`, and `ellipse()`.
 
-If you're feeling more comfortable, use some combination of **repitition**, **transformation**, **randomness**, or **parameterization** in each of your sketches. Use functions, arrays, objects, and for loops as needed to achieve your goals.
+If you're feeling more comfortable, use some combination of **repetition**, **transformation**, **randomness**, or **parameterization** in each of your sketches. Use functions, arrays, objects, and for loops as needed to achieve your goals.
