@@ -42,6 +42,10 @@ We often use concepts derived from computer science like **abstraction**, **enca
 
 We'll look at some of these today as we work together on live-coding some sketches.
 
+### Live-coding sketch #1
+
+![Sol LeWitt Wall Drawing #160](https://massmoca.org/wp-content/uploads/2015/12/detail-page-half-width-160-1280x1280.jpg)
+
 ## Resources
 
 
