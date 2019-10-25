@@ -56,6 +56,38 @@ A black outlined square with a red horizontal line from the midpoint of the left
 
 ![#154 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_154.jpg)
 
+```javascript
+// a better solution
+function setup() {
+  createCanvas(600, 600);
+}
+
+function draw() {
+  background(250);
+
+  draw154(width/2, height/2, width * 0.8, height * 0.8);
+  noLoop();
+}
+
+function draw154(x, y, w, h) {
+  stroke(20);
+  noFill();
+  
+  rectMode(CENTER);
+  push();
+  translate(x, y);
+  rect(0, 0, w, h);
+  pop();
+  
+  fill(0);
+  push();
+  translate(x - (w / 2), y);
+  stroke(220, 0, 0);
+  line(0, 0, w * 0.66, 0);
+  pop();
+}
+```
+
 #### [Sol LeWitt — Wall Drawing #160](https://massmoca.org/event/walldrawing160/)
 
 A black outlined square with a red diagonal line centered on the axis between the upper left and lower right corners and another red diagonal line centered on the axis between the lower left and upper right corners.
