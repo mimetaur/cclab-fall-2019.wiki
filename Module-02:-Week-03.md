@@ -111,6 +111,28 @@ A black outlined square with a red diagonal line centered on the axis between th
 
 ![#160 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_160.jpg)
 
+```javascript
+// wall drawing #86
+function setup() {
+  createCanvas(600, 400);
+}
+
+function draw() {
+  background(180);
+  for (let i = 0; i < 100; i++) {
+    let lineStartX = random(width);
+    let lineStartY = random(height);
+    applyMatrix();
+    translate(lineStartX, lineStartY);
+    angleMode(DEGREES); 
+    rotate(random(360));
+    line(0, 0, 0, 120);
+    resetMatrix();
+  }
+  noLoop();
+}
+```
+
 #### [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
 
 The room (or wall) is divided vertically into fifteen parts. All one-, two-, three-, and four-part combinations of four colors, using color ink washes.
