@@ -57,7 +57,24 @@ A black outlined square with a red horizontal line from the midpoint of the left
 ![#154 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_154.jpg)
 
 ```javascript
-// a better solution
+// a naive solution to wall drawing #154
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(250);
+  
+  stroke(20);
+  noFill();
+  rect(50,50,300,300);
+  stroke(200,0,0);
+  line(50,200,250,200);
+}
+```
+
+```javascript
+// a better solution to #154
 function setup() {
   createCanvas(600, 600);
 }
