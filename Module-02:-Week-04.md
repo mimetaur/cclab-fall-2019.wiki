@@ -44,4 +44,4 @@ All of the readings are available [here](https://github.com/mimetaur/cclab-fall-
 
 1. Read Form + Code chapter 3. Write a ~100 word response in our [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5522009).
 
-2. Try adding a GUI to two of your existing sketches. (If you can't figure it out, you can also try coding up some new sketches in the style of the Sol LeWitt Wall Drawing's and use global variables instead.)
+2. Try adding a GUI to two of your existing sketches. (If you can't figure it out, you can also try coding up some new sketches in the style of the Sol LeWitt Wall Drawings and use global variables instead.)
