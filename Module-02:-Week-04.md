@@ -34,8 +34,8 @@ Now that you have seen a few examples, try adding a GUI to Wall Drawing #154.
 3. It may also help to look at [the documentation](https://github.com/bitcraftlab/p5.gui)
 
 ## Resources
-[p5.gui](https://github.com/bitcraftlab/p5.gui)
-[p5 libraries](https://p5js.org/libraries/)
+* [p5.gui](https://github.com/bitcraftlab/p5.gui)
+* [p5 libraries](https://p5js.org/libraries/)
 
 ## Reading
 Read chapter 5 of Form + Code and post a short (~100 word) reading response to the [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5522009).
