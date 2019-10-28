@@ -8,6 +8,10 @@ Those of you using Unity are accustomed to exposing variables as GUI elements al
 Let's try using a GUI library to speed up the process.
 
 ### An Example: Wall Drawing #86
+![version 1](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week04/examples/images/drawing_086_01.png)
+![version 2](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week04/examples/images/drawing_086_02.png)
+![version 3](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week04/examples/images/drawing_086_03.png)
+
 1. Download [this zip file](https://github.com/mimetaur/cclab-fall-2019/raw/master/module02/week04/examples/drawing_086.zip)
 2. Open the `sketch.js` file in your editor
 3. Open the `index.html` file in Chrome.
