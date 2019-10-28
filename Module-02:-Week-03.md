@@ -64,7 +64,7 @@ function setup() {
 
 function draw() {
   background(250);
-  
+
   stroke(20);
   noFill();
   rect(50,50,300,300);
@@ -89,13 +89,13 @@ function draw() {
 function draw154(x, y, w, h) {
   stroke(20);
   noFill();
-  
+
   rectMode(CENTER);
   push();
   translate(x, y);
   rect(0, 0, w, h);
   pop();
-  
+
   fill(0);
   push();
   translate(x - (w / 2), y);
@@ -111,6 +111,18 @@ A black outlined square with a red diagonal line centered on the axis between th
 
 ![#160 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_160.jpg)
 
+#### [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
+
+The room (or wall) is divided vertically into fifteen parts. All one-, two-, three-, and four-part combinations of four colors, using color ink washes.
+
+![#422 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_422.jpg)
+
+#### [Sol LeWitt — Wall Drawing #86](https://massmoca.org/event/walldrawing86/)
+
+Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
+
+![#86 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_86.jpg)
+
 ```javascript
 // wall drawing #86
 function setup() {
@@ -124,7 +136,7 @@ function draw() {
     let lineStartY = random(height);
     applyMatrix();
     translate(lineStartX, lineStartY);
-    angleMode(DEGREES); 
+    angleMode(DEGREES);
     rotate(random(360));
     line(0, 0, 0, 120);
     resetMatrix();
@@ -132,18 +144,6 @@ function draw() {
   noLoop();
 }
 ```
-
-#### [Sol LeWitt — Wall Drawing #422](https://massmoca.org/event/walldrawing422/)
-
-The room (or wall) is divided vertically into fifteen parts. All one-, two-, three-, and four-part combinations of four colors, using color ink washes.
-
-![#422 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_422.jpg)
-
-#### [Sol LeWitt — Wall Drawing #86](https://massmoca.org/event/walldrawing86/)
-
-Ten thousand lines about 10 inches (25 cm) long, covering the wall evenly.
-
-![#86 image](https://github.com/mimetaur/cclab-fall-2019/blob/master/module02/week03/examples/wall_drawing_86.jpg)
 
 ## In-class individual assignment (if there's time)
 Approach this the same way I did translating the above wall drawings into code.
