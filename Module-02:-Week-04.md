@@ -43,7 +43,7 @@ Read chapter 5 of Form + Code and post a short (~100 word) reading response to t
 All of the readings are available [here](https://github.com/mimetaur/cclab-fall-2019/tree/master/module02/readings).
 
 ## Homework
-**All homework is due Thursday, October 31st.**
+**All homework is due Thursday, November 7th.**
 
 1. Read Form + Code chapter 5. Write a ~100 word response in our [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5522009).
 
