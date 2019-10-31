@@ -47,6 +47,4 @@ All of the readings are available [here](https://github.com/mimetaur/cclab-fall-
 
 1. Read Form + Code chapter 5. Write a ~100 word response in our [Canvas discussion thread](https://canvas.newschool.edu/courses/1460251/discussion_topics/5522009).
 
-2. Try adding a GUI to two of your existing sketches. (If you can't figure it out, you can also try coding up some new sketches in the style of the Sol LeWitt Wall Drawings and use global variables instead.)
-
-3. Pick your coolest sketch you've made so far in Module 2. It could be something you are particularly proud of visually, in the interaction, or in the code. There are no rules as to what this can be. Send it to me by the beginning of class next Thursday, and we'll do a "show and tell" in class where we look at both the output AND the code. Make sure you understand your code, don't just show something that you copy and pasted, because I'm going to ask you about how it works!
+2. Pick your coolest sketch you've made so far in Module 2. It could be something you are particularly proud of visually, in the interaction, or in the code. There are no rules as to what this can be. Send it to me by the beginning of class next Thursday, and we'll do a "show and tell" in class where we look at both the output AND the code. Make sure you understand your code, don't just show something that you copy and pasted, because I'm going to ask you about how it works!
