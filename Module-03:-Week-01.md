@@ -11,7 +11,9 @@
 * [Iannis Xenakis - Pithoprakta](https://www.youtube.com/watch?v=nvH2KYYJg-o&feature=emb_logo)
 
 ## In-class tutorial
-[Learning synths: Get Started Making Sounds](https://learningsynths.ableton.com/get-started/get-started-making-sounds) - play through **Get Started**, **Making Changes**, and **Synth Basics**.
+[Learning synths: Get Started Making Sounds](https://learningsynths.ableton.com/get-started/get-started-making-sounds)
+
+Play through **Get Started**, **Making Changes**, and **Synth Basics**.
 
 ## For Next Class
 
