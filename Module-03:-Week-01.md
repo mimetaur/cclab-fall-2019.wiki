@@ -20,6 +20,7 @@ Play through **Get Started**, **Making Changes**, and **Synth Basics**.
 **Bring headphones to class!**
 
 ### Read
+* [Interview with Ryoji Ikeda](https://ums.org/2014/10/08/artist-interview-ryoji-ikeda-creator-of-superposition/)
 * [Iannis Xenakis: Architect of Light and Sound](https://github.com/mimetaur/cclab-fall-2019/raw/master/module03/reading/Iannis_XenakisArchitect_of_Li.pdf)
 * [Unsettling Brian Eno's Music for Airports](https://github.com/mimetaur/cclab-fall-2019/raw/master/module03/reading/Unsettling_Brian_Eno's_Music_f.pdf)
 
