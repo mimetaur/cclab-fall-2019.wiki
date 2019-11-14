@@ -10,6 +10,9 @@
 * [Brian Eno — Discreet Music](https://www.youtube.com/watch?v=tLZtnadL1s0&feature=emb_logo)
 * [Iannis Xenakis - Pithoprakta](https://www.youtube.com/watch?v=nvH2KYYJg-o&feature=emb_logo)
 
+## In-class tutorial
+[Learning synths: Get Started Making Sounds](https://learningsynths.ableton.com/get-started/get-started-making-sounds)
+
 ## For Next Class
 
 **Bring headphones to class!**
