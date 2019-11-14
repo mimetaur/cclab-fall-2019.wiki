@@ -16,10 +16,14 @@
 **Bring headphones to class!**
 
 ### Read
-tbd
+* [Iannis Xenakis: Architect of Light and Sound](https://github.com/mimetaur/cclab-fall-2019/raw/master/module03/reading/Iannis_XenakisArchitect_of_Li.pdf)
+* [Unsettling Brian Eno's Music for Airports](https://github.com/mimetaur/cclab-fall-2019/raw/master/module03/reading/Unsettling_Brian_Eno's_Music_f.pdf)
 
 ### Listen
-tbd
+* [Brian Eno - Music for Airports](https://www.youtube.com/watch?v=vNwYtllyt3Q)
+* [On And On And On: A Guide to Generative Electronic Music](https://daily.bandcamp.com/2019/07/19/generative-music-guide/)
 
 ### Watch
-tbd
+* [Intro To Synthesis Part 1: Oscillators | Reverb Learn To Play](https://www.youtube.com/watch?v=xyVFIPtOsm8)
+* [Intro To Synthesis Part 2: Shaping Multiple Oscillators | Reverb Learn To Play](https://www.youtube.com/watch?v=X76j7v6n-V8)
+* [An Intro to Making Generative Music on Modular](https://www.youtube.com/watch?v=NvrxQbh6vAg&index=29&list=LLwoSGcWdDBEoLWHryp9E7nA)
