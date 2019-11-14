@@ -7,9 +7,8 @@
 [Slides are here](https://docs.google.com/presentation/d/1YVxvBoUxW9dgqgM1dQ6zgwropkapcgDVdwCIFGs8uKo/edit?usp=sharing)
 
 ## In-class Listening
-* Brian Eno — Discreet Music
-* Xenakis piece
-* tbd
+* [Brian Eno — Discreet Music](https://www.youtube.com/watch?v=tLZtnadL1s0&feature=emb_logo)
+* [Iannis Xenakis - Pithoprakta](https://www.youtube.com/watch?v=nvH2KYYJg-o&feature=emb_logo)
 
 ## For Next Class
 
