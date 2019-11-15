@@ -1,3 +1,6 @@
+Go here for class materials:
+https://github.com/mimetaur/cclab-fall-2019/wiki/Module-03:-Week-01
+ 
 ## Introduction
 * Welcome to Module 3 of CC Lab. I'll be talking about generative sound.
 * You may not know what "generative sound" **is** yet. That's fine. We'll talk about these topics both individually and together over the next four weeks.
