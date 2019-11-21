@@ -3,8 +3,10 @@ This URL: https://github.com/mimetaur/cclab-fall-2019/wiki/Module-03:-Week-02
 ## Lecture and Review
 ### Inspiration: generative and data-driven audiovisual work
 * [Physicist of Sound | Carsten Nicolai](https://www.youtube.com/watch?v=zCBIKXFrfNA)
+* [The immense electronic art of Ryoji Ikeda](https://www.youtube.com/watch?v=5y7WZk_IVqI)
 * [Herman Kolgen - Seismik (2016)](https://vimeo.com/90652292)
 * [Herman Kolgen - ISOTOPP (2018)](https://vimeo.com/274409044)
+
 
 ### Review: Sound Qualities
 * Amplitude (otherwise known as pitch, or loudness)
