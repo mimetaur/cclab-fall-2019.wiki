@@ -7,7 +7,7 @@ This URL: https://github.com/mimetaur/cclab-fall-2019/wiki/Module-03:-Week-03
 * [Vladislav Delay](https://vladislavdelay.bandcamp.com/album/multila-2)
 
 ### Review: Synthesis
-* Why so much emphasis on sound synthesis?
+* We'll be using these tools in SuperCollider today
 * Oscillators
 * Filters
 * Amplifiers
